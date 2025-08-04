@@ -1,0 +1,29 @@
+Testsuite: tdd.TicTacToeTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.01 sec
+------------- Standard Output ---------------
+Invalid input. Please enter a number between 3 and 10.
+Invalid input. Please enter a number between 3 and 10.
+Invalid input. Please enter a valid number between 3 and 10.
+Invalid input. Please enter a valid number between 3 and 10.
+PLAYER-X has won this round!
+Player PLAYER-X has won: 1 time(s).
+Player PLAYER-O has won: 0 time(s).
+The final winner is: PLAYER-X!!!
+
+PLAYER-O has won this round!
+Player PLAYER-X has won: 1 time(s).
+Player PLAYER-O has won: 1 time(s).
+Its a tie!
+
+PLAYER-X has won this round!
+Player PLAYER-X has won: 2 time(s).
+Player PLAYER-O has won: 1 time(s).
+The final winner is: PLAYER-X!!!
+
+------------- ---------------- ---------------
+
+Testcase: verifyBoardSizeTest took 0.001 sec
+Testcase: checkWinnerTest took 0.001 sec
+Testcase: handleWinnerTest took 0.005 sec
+Testcase: isValidPositionTest took 0 sec
+Testcase: isFullTest took 0 sec
